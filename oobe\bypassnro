@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>oobe\bypassnro</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background: linear-gradient(120deg, #0f172a, #1e3a8a);
+    color: white;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    animation: fadeDown 2s ease;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    opacity: 0.8;
+    margin-bottom: 40px;
+    animation: fadeUp 2s ease;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    line-height: 1.8;
+    animation: fadeIn 3s ease;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+button {
+    margin-top: 40px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #60a5fa;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3b82f6;
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(30px);} 
+    to {opacity: 1; transform: translateY(0);} 
+}
+
+@keyframes fadeDown {
+    from {opacity: 0; transform: translateY(-30px);} 
+    to {opacity: 1; transform: translateY(0);} 
+}
+
+@keyframes fadeUp {
+    from {opacity: 0; transform: translateY(30px);} 
+    to {opacity: 1; transform: translateY(0);} 
+}
+
+/* floating hearts */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>oobe\bypassnro</h1>
+    <div class="subtitle">Click here! to open my heart</div>
+
+    <div class="card" id="text">
+        <p>Klik tombol di bawah yaaa</p>
+    </div>
+
+    <button onclick="showText()">Open my heart</button>
+</div>
+
+<script>
+const text = `Terima kasih…
+atas hadirnya kamu,
+di waktu yang mungkin singkat,
+namun meninggalkan jejak yang tak sebentar.
+
+Di kota ini, aku pernah jadi asing.
+Tak mengenal siapa-siapa,
+tak tahu harus berpijak di mana.
+Lalu kamu datang—
+seperti teduh yang tak direncanakan.
+
+Terima kasih sudah jadi tempatku berteduh
+saat hujan datang tanpa aba-aba.
+Terima kasih sudah jadi tempatku menitipkan hal-hal kecil,
+yang diam-diam menyimpan rasa aman.
+
+Kini yang justru kutakuti adalah langit yang terlalu cerah.
+Karena aku tahu,
+suatu hari nanti kamu akan pergi,
+dan aku harus belajar kembali berjalan sendiri.
+Aku takut, saat hujan turun deras,
+aku tak lagi tahu harus berteduh ke mana.
+Aku takut, saat aku melewati tempatmu,
+yang tersisa hanya ruang kosong
+dan kenangan yang tak bisa dipanggil pulang.
+
+Terima kasih sudah sabar mengajariku banyak hal,
+meski aku sering tertinggal dalam memahami.
+Maaf…
+karena sering mencuri waktu istirahatmu
+hanya untuk menjawab rasa penasaranku.
+
+Kamu adalah awal dari keberanianku.
+Kalau bukan karena kamu,
+mungkin aku masih berdiri di sudut,
+diam, ragu, dan takut memulai.
+
+Aku tak bisa membayangkan
+bagaimana hari-hari itu tanpa kamu.
+Mungkin hanya akan dipenuhi kebingungan
+tanpa arah yang jelas.
+
+Aku masih ingat,
+bagaimana aku diam-diam mengikuti langkahmu,
+bahkan sampai ke ruang yang seharusnya bukan tempatku.
+Memalukan, memang—
+tapi di situlah aku mulai belajar mendekat.
+
+Awalnya aku takut.
+Kamu terlihat seperti seseorang yang sulit dijangkau—
+pintar, sibuk, dan sedikit dingin.
+Tapi ternyata,
+di balik itu semua, kamu adalah rumah kecil
+yang hangat dengan caranya sendiri.
+
+Aku pernah mencarimu dalam dunia yang tak kukenal,
+menyusun potongan informasi yang sedikit,
+hanya untuk menemukan satu nama: kamu.
+Dan saat kamu kembali menyapaku di sana,
+entah kenapa, hatiku terasa ringan.
+
+Hari-hari perlahan berubah.
+Yang awalnya canggung,
+menjadi tawa.
+Yang awalnya jauh,
+menjadi dekat.
+
+Kamu memang menyebalkan—
+tapi justru di situlah aku menemukan
+cara untuk merasa nyaman.
+
+Bersamamu, hari-hari di sana terasa hidup.
+Bahkan tanpa kusadari,
+semangatku datang hanya karena tahu kamu ada.
+
+Dan ketika kamu tidak ada,
+semuanya terasa sunyi.
+Seperti ruang yang kehilangan suara.
+
+Pernah suatu hari aku tenggelam dalam sedih,
+merasa asing bahkan di tempat yang seharusnya akrab.
+Lalu kamu datang,
+duduk di dekatku,
+mengajak tertawa tanpa tahu
+betapa kamu telah menyelamatkanku hari itu.
+
+Terima kasih…
+untuk hal-hal sederhana
+yang ternyata begitu berarti.
+
+Mungkin bagimu itu biasa saja,
+tapi bagiku, itu adalah cahaya
+di hari-hari yang sempat redup.
+
+Dari hari-hari yang kita jalani,
+dari obrolan sederhana yang tak pernah terasa biasa,
+dan dari tawa yang lahir tanpa rencana—
+entah sejak kapan, semuanya mulai terasa berbeda.
+
+Kota ini yang awalnya hanya tempat singgah,
+perlahan berubah jadi ruang penuh cerita.
+Dan anehnya, hampir di setiap sudutnya…
+selalu ada kamu di dalamnya.
+
+Ada banyak hal yang mungkin terlihat kecil,
+tapi diam-diam tinggal lebih lama dari yang seharusnya.
+Seperti kebersamaan yang tak pernah aku rencanakan,
+namun justru paling sulit aku lupakan.
+
+Aku juga masih menyimpan satu momen itu—
+saat kita duduk berdampingan,
+menatap layar yang sama,
+dalam diam yang justru terasa hangat.
+
+Itu sederhana,
+tapi entah kenapa… berbeda.
+
+Mungkin karena untuk pertama kalinya,
+aku berbagi pengalaman seperti itu
+dengan seseorang yang bukan sekadar “siapa-siapa”.
+
+Dan sejak saat itu,
+aku mulai sadar—
+ada sesuatu yang tumbuh pelan-pelan,
+tanpa suara,
+tanpa izin.
+
+Perasaan yang tak pernah aku rencanakan,
+tapi juga tak pernah ingin aku hentikan.
+
+Aku tidak tahu harus menamai ini apa.
+Yang jelas, setiap hari bersamamu
+selalu terasa lebih ringan,
+lebih hidup,
+dan lebih ingin aku ulang.
+
+Dan jika suatu hari langkah kita berpisah,
+biarkan kenangan ini tetap tinggal—
+sebagai bukti
+bahwa aku pernah menemukan hangat
+di tengah asingnya dunia.
+
+Bersama kamu.
+
+Dan kalau suatu hari nanti kamu bertanya,
+“apa yang sebenarnya aku rasakan?”
+
+mungkin aku hanya akan tersenyum,
+dan membiarkan semua kenangan ini
+yang menjawabnya.
+`;
+
+function showText() {
+    document.getElementById("text").innerText = text;
+}
+
+// floating hearts generator
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerText = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 5000);
+}, 500);
+</script>
+
+</body>
+</html>
